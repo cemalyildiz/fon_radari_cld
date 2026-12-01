@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-01T04:59:59Z",
+  "generated_at": "2026-12-01T23:43:27Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
-    {
-      "id": "innowwide-5-2026",
-      "baslik": "Innowwide 5. Çağrısı - Yenilikçi KOBİ'ler için Avrupa Ortaklığı (Piyasa Fizibilite Projeleri)",
-      "kurum": "Innowwide (Yenilikçi KOBİ'ler için Avrupa Ortaklığı, AB finansmanı) + TÜBİTAK TEYDEB",
-      "basvuru_bitis": "2026-12-01",
-      "kalan_gun": 0,
-      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi"
-    },
     {
       "id": "forest-pathways-2026",
       "baslik": "Ufuk Avrupa FOREST Ortaklığı 2026 Ortak Çağrısı - FORESTPathways (1071)",
       "kurum": "FOREST Ortaklığı (Horizon Europe) + TÜBİTAK",
       "basvuru_bitis": "2026-12-02",
-      "kalan_gun": 1,
+      "kalan_gun": 0,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/ufuk-avrupa-programi-forest-ortakligi-2026-ortak-cagrisi-basvurulara-acildi"
     },
     {
@@ -23,7 +15,7 @@
       "baslik": "KOSGEB Yeşil Sanayi Destek Programı - 2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı",
       "kurum": "KOSGEB (Türkiye Yeşil Sanayi Projesi, Dünya Bankası desteğiyle)",
       "basvuru_bitis": "2026-12-09",
-      "kalan_gun": 8,
+      "kalan_gun": 7,
       "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek"
     },
     {
@@ -31,8 +23,24 @@
       "baslik": "1007 - SAVTAG Alternatif Haberleşme Sistemi Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-14",
-      "kalan_gun": 13,
+      "kalan_gun": 12,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-alternatif-haberlesme-sistemi-gelistirilmesi-projesi-cagrisi-acildi"
+    },
+    {
+      "id": "tubitak-1007-savtag-balistik-kiyafet",
+      "baslik": "1007 - SAVTAG Balistik Kıyafet Geliştirilmesi Projesi Çağrısı",
+      "kurum": "TÜBİTAK ARDEB - SAVTAG",
+      "basvuru_bitis": "2026-12-16",
+      "kalan_gun": 14,
+      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi"
+    },
+    {
+      "id": "tubitak-1007-savtag-aromatik-poliamid",
+      "baslik": "1007 - SAVTAG Balistik Amaçlı Aromatik Poliamid Geliştirilmesi Projesi Çağrısı",
+      "kurum": "TÜBİTAK ARDEB - SAVTAG",
+      "basvuru_bitis": "2026-12-16",
+      "kalan_gun": 14,
+      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi"
     }
   ]
 }

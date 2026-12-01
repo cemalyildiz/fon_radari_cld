@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:59:59Z",
+  "generated_at": "2026-12-01T23:43:27Z",
   "adaylar": [
     {
       "baslik": "1501 - TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı",
@@ -490,6 +490,13 @@
       "url": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1832-sanayide-yesil-donusum-2026-3-cagrisi-basvuruya-acildi",
       "kaynak": "TÜBİTAK - Ulusal Destek Programları",
       "ilk_gorulme": "2026-11-30T16:48:48Z",
+      "durum": "yeni"
+    },
+    {
+      "baslik": "TİCARET BAKANLIĞI, E-İHRACAT DESTEKLERİNİN DAHA ETKİN KULLANILMASI AMACIYLA YENİ D&#220;ZENLEMELER HAYATA GE&#199;İRDİ 01 Aralık 2026",
+      "url": "https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi",
+      "kaynak": "Ticaret Bakanlığı - Haberler",
+      "ilk_gorulme": "2026-12-01T23:43:27Z",
       "durum": "yeni"
     }
   ],

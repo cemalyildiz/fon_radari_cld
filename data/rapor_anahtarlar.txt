@@ -5,7 +5,6 @@ izleme:eureka-globalstars-japonya-2026:sayfa, kaydın son teyidinden (2026-11-18
 izleme:tubitak-1007-savtag-balistik-kiyafet:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-1007-savtag-aromatik-poliamid:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:ep-permed-jtc2027:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:innowwide-5-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-1007-savtag-alternatif-haberlesme:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:forest-pathways-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-1832-2026-3:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
@@ -19,6 +18,7 @@ dogrulama:tubitak-1007-savtag-aromatik-poliamid:kismi teyit: Bütçe, süre ve m
 dogrulama:ep-permed-jtc2027:kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
 dogrulama:tubitak-1007-savtag-alternatif-haberlesme:kismi teyit: Başvuru koşulları, bütçe ve süre bu kayıtta okunmadı
 dogrulama:forest-pathways-2026:kismi teyit: Bütçe ve firma katılım koşulları ulusal başvuru kuralları dokümanından okunmadı
+kesif:https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi
 kesif:https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1832-sanayide-yesil-donusum-2026-3-cagrisi-basvuruya-acildi
 kesif:https://tubitak.gov.tr/tr/duyuru/futurefoods-2026-uluslararasi-ortak-cagrisi-acildi
 kesif:https://tubitak.gov.tr/en/announcement/futurefoods-2026-joint-transnational-co-funded-call-open-applications
