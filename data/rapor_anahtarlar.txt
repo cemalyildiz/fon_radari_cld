@@ -16,6 +16,8 @@ dogrulama:tubitak-1007-savtag-balistik-kiyafet:kismi teyit: Bütçe, süre ve m�
 dogrulama:tubitak-1007-savtag-aromatik-poliamid:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:ep-permed-jtc2027:kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
 dogrulama:tubitak-1007-savtag-alternatif-haberlesme:kismi teyit: Başvuru koşulları, bütçe ve süre bu kayıtta okunmadı
+kesif:https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi
+kesif:https://tubitak.gov.tr/en/announcement/4008-inclusive-science-and-social-practices-support-programme-individuals-special-needs-5th-call-open-application
 kesif:https://ticaret.gov.tr/haberler/ticaret-bakanligi-e-ihracat-desteklerinin-daha-etkin-kullanilmasi-amaciyla-yeni-duzenlemeler-hayata-gecirdi
 kesif:https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1832-sanayide-yesil-donusum-2026-3-cagrisi-basvuruya-acildi
 kesif:https://tubitak.gov.tr/tr/duyuru/futurefoods-2026-uluslararasi-ortak-cagrisi-acildi
