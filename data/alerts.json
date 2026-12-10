@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-09T18:51:43Z",
+  "generated_at": "2026-12-10T05:13:57Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
-    {
-      "id": "kosgeb-yesil-sanayi-2026-01",
-      "baslik": "KOSGEB Yeşil Sanayi Destek Programı - 2026-01 Sanayide Temiz ve Döngüsel Ekonomi Proje Teklif Çağrısı",
-      "kurum": "KOSGEB (Türkiye Yeşil Sanayi Projesi, Dünya Bankası desteğiyle)",
-      "basvuru_bitis": "2026-12-09",
-      "kalan_gun": 0,
-      "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek"
-    },
     {
       "id": "tubitak-1007-savtag-alternatif-haberlesme",
       "baslik": "1007 - SAVTAG Alternatif Haberleşme Sistemi Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-14",
-      "kalan_gun": 5,
+      "kalan_gun": 4,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-alternatif-haberlesme-sistemi-gelistirilmesi-projesi-cagrisi-acildi"
     },
     {
@@ -23,7 +15,7 @@
       "baslik": "1007 - SAVTAG Balistik Kıyafet Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 7,
+      "kalan_gun": 6,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi"
     },
     {
@@ -31,7 +23,7 @@
       "baslik": "1007 - SAVTAG Balistik Amaçlı Aromatik Poliamid Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 7,
+      "kalan_gun": 6,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi"
     },
     {
@@ -39,7 +31,7 @@
       "baslik": "2244 - Sanayi Doktora Programı (2026 Yılı Çağrısı)",
       "kurum": "TÜBİTAK BİDEB",
       "basvuru_bitis": "2026-12-22",
-      "kalan_gun": 13,
+      "kalan_gun": 12,
       "kaynak_url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi"
     }
   ]
