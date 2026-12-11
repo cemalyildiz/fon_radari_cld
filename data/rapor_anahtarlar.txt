@@ -5,12 +5,13 @@ izleme:tubitak-1007-savtag-aromatik-poliamid:sayfa, kaydın son teyidinden (2026
 izleme:ep-permed-jtc2027:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-1007-savtag-alternatif-haberlesme:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-1832-2026-3:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|kayıttaki son başvuru tarihi (2027-01-04) çağrı belgesinde (PDF) bulunamadı
-dogrulama:tubitak-1831:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:horizon-cl5-2026:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-turquality:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-urge:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
-dogrulama:ticaret-yesil-mutabakat-responsible:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:kalkinma-ajanslari-genel:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:tubitak-1831:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:horizon-cl5-2026:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-turquality:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-urge:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
+dogrulama:ticaret-yesil-mutabakat-responsible:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:marka-teknik-destek-2026:teyit 31 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:kalkinma-ajanslari-genel:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:kosgeb-yapay-zeka-kredi-2026:kismi teyit: Kredinin faiz/maliyet koşulları duyuruda yok; program sayfası ayrıca okunmadı
 dogrulama:eureka-turkiye-ispanya-2026:kismi teyit: Ulusal (1509) ön başvuru ve başvuru tarihleri duyuruda yok, e-postayla bildirilecek
 dogrulama:eureka-globalstars-japonya-2026:kismi teyit: Ulusal (1509) başvuru tarihleri duyuruda yok, e-postayla bildirilecek
