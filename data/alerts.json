@@ -1,21 +1,13 @@
 {
-  "generated_at": "2026-12-14T05:17:58Z",
+  "generated_at": "2026-12-14T22:22:04Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
-    {
-      "id": "tubitak-1007-savtag-alternatif-haberlesme",
-      "baslik": "1007 - SAVTAG Alternatif Haberleşme Sistemi Geliştirilmesi Projesi Çağrısı",
-      "kurum": "TÜBİTAK ARDEB - SAVTAG",
-      "basvuru_bitis": "2026-12-14",
-      "kalan_gun": 0,
-      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-alternatif-haberlesme-sistemi-gelistirilmesi-projesi-cagrisi-acildi"
-    },
     {
       "id": "tubitak-1007-savtag-balistik-kiyafet",
       "baslik": "1007 - SAVTAG Balistik Kıyafet Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 2,
+      "kalan_gun": 1,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi"
     },
     {
@@ -23,7 +15,7 @@
       "baslik": "1007 - SAVTAG Balistik Amaçlı Aromatik Poliamid Geliştirilmesi Projesi Çağrısı",
       "kurum": "TÜBİTAK ARDEB - SAVTAG",
       "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 2,
+      "kalan_gun": 1,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi"
     },
     {
@@ -31,7 +23,7 @@
       "baslik": "2244 - Sanayi Doktora Programı (2026 Yılı Çağrısı)",
       "kurum": "TÜBİTAK BİDEB",
       "basvuru_bitis": "2026-12-22",
-      "kalan_gun": 8,
+      "kalan_gun": 7,
       "kaynak_url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi"
     }
   ]

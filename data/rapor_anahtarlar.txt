@@ -1,17 +1,16 @@
-izleme:eureka-turkiye-ispanya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:eureka-globalstars-japonya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:tubitak-1007-savtag-balistik-kiyafet:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:tubitak-1007-savtag-aromatik-poliamid:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:ep-permed-jtc2027:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
-izleme:tubitak-1007-savtag-alternatif-haberlesme:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
+izleme:eureka-turkiye-ispanya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
+izleme:eureka-globalstars-japonya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
+izleme:tubitak-1007-savtag-balistik-kiyafet:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
+izleme:tubitak-1007-savtag-aromatik-poliamid:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
+izleme:ep-permed-jtc2027:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
 izleme:tubitak-1832-2026-3:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|kayıttaki son başvuru tarihi (2027-01-04) çağrı belgesinde (PDF) bulunamadı
-dogrulama:tubitak-1831:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:horizon-cl5-2026:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-turquality:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-urge:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
-dogrulama:ticaret-yesil-mutabakat-responsible:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:marka-teknik-destek-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:kalkinma-ajanslari-genel:teyit 40 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:tubitak-1831:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:horizon-cl5-2026:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-turquality:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-urge:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
+dogrulama:ticaret-yesil-mutabakat-responsible:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:marka-teknik-destek-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:kalkinma-ajanslari-genel:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:kosgeb-yapay-zeka-kredi-2026:kismi teyit: Kredinin faiz/maliyet koşulları duyuruda yok; program sayfası ayrıca okunmadı
 dogrulama:eureka-turkiye-ispanya-2026:kismi teyit: Ulusal (1509) ön başvuru ve başvuru tarihleri duyuruda yok, e-postayla bildirilecek
 dogrulama:eureka-globalstars-japonya-2026:kismi teyit: Ulusal (1509) başvuru tarihleri duyuruda yok, e-postayla bildirilecek
@@ -19,7 +18,12 @@ dogrulama:tubitak-2244-2026:kismi teyit: Burs/destek tutarları ve proje süresi
 dogrulama:tubitak-1007-savtag-balistik-kiyafet:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:tubitak-1007-savtag-aromatik-poliamid:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:ep-permed-jtc2027:kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
-dogrulama:tubitak-1007-savtag-alternatif-haberlesme:kismi teyit: Başvuru koşulları, bütçe ve süre bu kayıtta okunmadı
+kesif:https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi
+kesif:https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi
+kesif:https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi
+kesif:https://tubitak.gov.tr/en/announcement/era4health-partnership-2027-nanodiagncd-call-open-applications
+kesif:https://tubitak.gov.tr/en/announcement/erdera-2027-joint-transnational-call-open-applications
+kesif:https://tubitak.gov.tr/en/announcement/4004-education-nature-and-science-schools-support-program-and-4005-innovative-educational-applications-support-program-application-period-extended
 kesif:https://tubitak.gov.tr/en/announcement/1001-national-earthquake-research-programme-udap-2026-call-results-announced
 kesif:https://tubitak.gov.tr/sites/default/files/2026-12/1601-2023-1_cagri_duyurusu_v2.pdf
 kesif:https://tubitak.gov.tr/sites/default/files/2026-12/1702_Cagri_Duyurusu.pdf
