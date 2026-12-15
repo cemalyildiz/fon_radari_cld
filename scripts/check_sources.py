@@ -57,27 +57,42 @@ ENGEL_IFADELERI = re.compile(r"erişim engellendi|access denied|captcha|cloudfla
 
 
 class MetinCikarici(HTMLParser):
+    ATLA = ("script", "style", "noscript", "svg", "header", "footer", "nav", "aside")
+
     def __init__(self):
         super().__init__()
-        self.parcalar, self._atla = [], 0
+        self.parcalar, self.makale, self._atla, self._makale = [], [], 0, 0
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style", "noscript", "svg", "header", "footer", "nav"):
+        if tag in self.ATLA:
             self._atla += 1
+        elif tag == "article":
+            self._makale += 1
 
     def handle_endtag(self, tag):
-        if tag in ("script", "style", "noscript", "svg", "header", "footer", "nav") and self._atla:
+        if tag in self.ATLA and self._atla:
             self._atla -= 1
+        elif tag == "article" and self._makale:
+            self._makale -= 1
 
     def handle_data(self, data):
         if not self._atla and data.strip():
             self.parcalar.append(data.strip())
+            if self._makale:
+                self.makale.append(data.strip())
+
+
+# Ozet hesaplama yontemi degisince eski referanslar karsilastirilamaz; yeni surumle yeniden tohumlanir.
+OZET_SURUMU = 2
 
 
 def gorunur_metin(html):
     p = MetinCikarici()
     p.feed(html)
-    metin = " ".join(p.parcalar)
+    # Sayfada <article> varsa yalnizca asil icerik izlenir: kenar cubugundaki "son duyurular"
+    # listesi her yeni duyuruda degisip yanlis "sayfa degisti" alarmi uretiyordu.
+    parcalar = p.makale if len(" ".join(p.makale)) >= 200 else p.parcalar
+    metin = " ".join(parcalar)
     # Her ziyarette degisebilen gurultuyu at (saat, sayac, telif yili vb.)
     metin = re.sub(r"\b\d{1,2}:\d{2}(:\d{2})?\b", "", metin)
     metin = re.sub(r"©\s*\d{4}", "", metin)
@@ -180,9 +195,10 @@ def kontrol_et(call, onceki):
         return sonuc
 
     h = ozet(metin)
-    sonuc["ozet"] = h
+    sonuc["ozet"], sonuc["ozet_surumu"] = h, OZET_SURUMU
     # Referans: kayit en son teyit edildiginde gorulen sayfa ozeti.
-    if onceki and onceki.get("teyit_tarihi") == teyit and onceki.get("referans_ozet"):
+    if (onceki and onceki.get("teyit_tarihi") == teyit and onceki.get("referans_ozet")
+            and onceki.get("ozet_surumu") == OZET_SURUMU):
         sonuc["teyit_tarihi"], sonuc["referans_ozet"] = teyit, onceki["referans_ozet"]
     else:
         # Kayit yeni teyit edilmis (veya ilk kez izleniyor): bugunku sayfa referans olur.

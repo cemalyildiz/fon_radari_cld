@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-14T22:22:04Z",
+  "last_checked": "2026-12-15T06:53:00Z",
   "calls": [
     {
       "id": "tubitak-1831",
@@ -1601,7 +1601,7 @@
       "kurum": "TÜBİTAK TEYDEB (Türkiye Yeşil Sanayi Projesi, Dünya Bankası desteğiyle)",
       "ozet": "Firmaların yeşil dönüşüm faaliyetlerine yönelik THS 3-9 aralığındaki Ar-Ge projeleri (prototip geliştirme, ileri geliştirme, doğrulama testleri; ölçek büyütme zorunlu, THS bitişi en az 7). Konu başlıkları: İklim Değişikliği, Çevre ve Biyoçeşitlilik; Temiz ve Döngüsel Ekonomi; Temiz, Erişilebilir ve Güvenli Enerji Arzı; Yeşil ve Sürdürülebilir Tarım; Sürdürülebilir Akıllı Ulaşım.",
       "basvuru_baslangic": "2026-11-09",
-      "basvuru_bitis": "2027-01-04",
+      "basvuru_bitis": "2027-01-11",
       "surekli_acik": false,
       "destek_turu": "Geri ödemeli destek; proje sonunda bir kısmı hibeye dönüşür (faizsiz)",
       "destek_miktari": "Proje bütçesi üst sınırı: mikro/küçük KOBİ 16.000.000 TL, orta KOBİ 26.000.000 TL, büyük 55.000.000 TL",
@@ -1614,21 +1614,21 @@
       "proje_suresi": "En fazla 24 ay",
       "sektor_odagi": "Sanayide yeşil dönüşüm Ar-Ge'si (THS 3-9)",
       "kaynak_url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-      "notlar": "Bu çağrı TÜBİTAK duyuru akışında ilan edilmeden program sayfasında yayımlandı (çağrı belgesi 09.11.2026). Takvim: açılış 9 Kasım 2026; kuruluş bazlı ön kayıt son tarihi 30 Aralık 2026; çağrı kapanışı (PRODİS'ten gönderim) 4 Ocak 2027. Sistem hatasıyla başvuru yapılamazsa en geç 11 Ocak 2027 mesai bitimine kadar dilekçe. Geri ödeme proje bitişinden 1 yıl sonra başlar, yılda iki taksit, geri ödemesiz süre dahil en fazla 4 yıl. Başvuruda geri ödemeli desteğin tamamı için Banka Referans Mektubu, sözleşmede Teminat Mektubu istenir. 2026-3'te: kuruluş başına 2 proje sınırı kaldırıldı (kuruluş bazlı bütçe takibi), önceki Ar-Ge'nin devamı olma şartı kaldırıldı, başarı sonrası ilave %20 hibe uygulaması kaldırıldı. Başarı için hedeflenen Yeşil Dönüşüm Göstergelerinden en az biri karşılanmalı. İletişim: yesilsanayi.basvuru@tubitak.gov.tr",
+      "notlar": "Bu çağrı TÜBİTAK duyuru akışında ilan edilmeden program sayfasında yayımlandı (çağrı belgesi 09.11.2026). Takvim (güncel çağrı belgesi, 15.12.2026 itibarıyla): açılış 9 Kasım 2026; kuruluş bazlı ön kayıt son tarihi 7 Ocak 2027; çağrı kapanışı (PRODİS'ten gönderim) 11 Ocak 2027 23:59. Sistem hatasıyla başvuru yapılamazsa en geç 18 Ocak 2027 mesai bitimine kadar dilekçe. SÜRE UZATILDI: ilk yayımlanan belgede ön kayıt 30 Aralık 2026, kapanış 4 Ocak 2027, dilekçe 11 Ocak 2027 idi. Geri ödeme proje bitişinden 1 yıl sonra başlar, yılda iki taksit, geri ödemesiz süre dahil en fazla 4 yıl. Başvuruda geri ödemeli desteğin tamamı için Banka Referans Mektubu, sözleşmede Teminat Mektubu istenir. 2026-3'te: kuruluş başına 2 proje sınırı kaldırıldı (kuruluş bazlı bütçe takibi), önceki Ar-Ge'nin devamı olma şartı kaldırıldı, başarı sonrası ilave %20 hibe uygulaması kaldırıldı. Başarı için hedeflenen Yeşil Dönüşüm Göstergelerinden en az biri karşılanmalı. İletişim: yesilsanayi.basvuru@tubitak.gov.tr",
       "ara_tarihler": [
         {
           "ad": "Kuruluş bazlı ön kayıt son tarihi",
-          "tarih": "2026-12-30"
+          "tarih": "2027-01-07"
         },
         {
           "ad": "Sistem hatası halinde dilekçe son tarihi",
-          "tarih": "2027-01-11"
+          "tarih": "2027-01-18"
         }
       ],
       "dogrulama": {
-        "tarih": "2026-11-18",
+        "tarih": "2026-12-15",
         "kaynak": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf",
-        "kanit": "1832 2026-3 Çağrı Duyurusu (PDF, program sayfasında): 'Çağrının açılış tarihi 09 Kasım 2026'; 'Kuruluş bazlı ön kayıt için son tarih 30 Aralık 2026'; 'Çağrı kapanış tarihi 04 Ocak 2027'; 'Mikro/Küçük KOBİ 16.000.000, Orta KOBİ 26.000.000, Büyük 55.000.000'; 'büyük ölçekli %70, KOBİ %80, deprem bölgesi KOBİ %90 geri ödemeli destek'; hibeye dönüşme 'BÜYÜK %50, KOBİ %60'; 'Proje süresi en fazla 24 ay'. TÜBİTAK duyuru arşivinde (18.11.2026) bu çağrıya ait duyuru yok.",
+        "kanit": "1832 2026-3 Çağrı Duyurusu (PDF, program sayfasında; 15.12.2026'da yeniden okundu): 'Kuruluş bazlı ön kayıt için son tarih 7 Ocak 2027'; 'Çağrı kapanış tarihi 11 Ocak 2027'; dilekçe için 'en geç 18 Ocak 2027 mesai bitimine kadar'. Çağrı sayfası (destek/.../cagri-1832-sanayide-yesil-donusum-2026-3-cagrisi-basvuruya-acildi): 'Başvuru aralığı 09 Kas 2026 - 00:00 / 11 Oca 2027 - 23:59' — belgeyle tutarlı. İlk belgede (18.11.2026 teyidi) ön kayıt 30 Aralık 2026, kapanış 04 Ocak 2027 idi; süre uzatılmış. Diğer bilgiler (16/26/55 M TL üst sınır, %70/%80/%90, hibeye dönüşme büyük %50 KOBİ %60, 24 ay) önceki teyitten.",
         "durum": "tam"
       }
     },
