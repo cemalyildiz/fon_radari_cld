@@ -12,6 +12,7 @@ dogrulama:tubitak-2244-2026:kismi teyit: Burs/destek tutarları ve proje süresi
 dogrulama:tubitak-1007-savtag-balistik-kiyafet:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:tubitak-1007-savtag-aromatik-poliamid:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:ep-permed-jtc2027:kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
+kesif:https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Sanayide_Temiz_ve_Do%CC%88ngu%CC%88sel_Ekonomi_Proje_Teklif_C%CC%A7ag%CC%86r%C4%B1s%C4%B1.pdf
 kesif:https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi
 kesif:https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi
 kesif:https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi
