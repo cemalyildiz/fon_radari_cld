@@ -1,9 +1,3 @@
-izleme:eureka-turkiye-ispanya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
-izleme:eureka-globalstars-japonya-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
-izleme:tubitak-1007-savtag-balistik-kiyafet:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
-izleme:tubitak-1007-savtag-aromatik-poliamid:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
-izleme:ep-permed-jtc2027:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|sayfada durum ifadesi: 
-izleme:tubitak-1832-2026-3:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti|kayıttaki son başvuru tarihi (2027-01-04) çağrı belgesinde (PDF) bulunamadı
 dogrulama:tubitak-1831:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:horizon-cl5-2026:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:ticaret-turquality:teyit 41 gun once yapilmis (sinir 30): yeniden teyit gerekli
