@@ -1,20 +1,27 @@
 {
-  "generated_at": "2026-12-15T06:59:57Z",
-  "aciklama": "Resmi kaynak sayfa izleme sonuclari (scripts/check_sources.py). Kayitlari degistirmez; yalnizca yeniden teyit gereken kayitlari isaretler.",
+  "generated_at": "2026-12-15T07:13:15Z",
+  "aciklama": "Resmi kaynak sayfa izleme sonuclari (scripts/check_sources.py). Resmi kaynakta degisen tarihler tarih_takip.py ile kayda otomatik islenir; digerleri yeniden teyit icin isaretlenir.",
   "kayitlar": {
     "tubitak-1831": {
       "url": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
-      "son_kontrol": "2026-12-15T06:56:37Z",
+      "son_kontrol": "2026-12-15T07:10:02Z",
       "bulgular": [],
       "ozet": "9928141e2cd5706f",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-04",
       "referans_ozet": "9928141e2cd5706f",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/destekler/destek/sanayi/ulusal-destek-programlari/cagri-1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
+          "etiket": "basvuruaraligi#-/",
+          "deger": "2030-01-01"
+        }
+      }
     },
     "horizon-cl5-2026": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-8-climate-energy-and-mobility_horizon-2026-2027_en.pdf",
-      "son_kontrol": "2026-12-15T06:56:41Z",
+      "son_kontrol": "2026-12-15T07:10:06Z",
       "bulgular": [
         "kaynak PDF; sayfa izleme yapılamıyor"
       ],
@@ -22,7 +29,7 @@
     },
     "ticaret-turquality": {
       "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/marka-ve-turquality-destegi",
-      "son_kontrol": "2026-12-15T06:56:46Z",
+      "son_kontrol": "2026-12-15T07:10:12Z",
       "bulgular": [],
       "ozet": "3d769ddba6837a28",
       "ozet_surumu": 2,
@@ -32,7 +39,7 @@
     },
     "ticaret-urge": {
       "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/ur-ge-proje-destegi",
-      "son_kontrol": "2026-12-15T06:57:37Z",
+      "son_kontrol": "2026-12-15T07:10:39Z",
       "bulgular": [],
       "ozet": "6a8a76b5066246b2",
       "ozet_surumu": 2,
@@ -42,7 +49,7 @@
     },
     "ticaret-yesil-mutabakat-responsible": {
       "url": "https://ticaret.gov.tr/destekler/ihracat-destekleri/5973-sayili-ihracat-destekleri-hakkinda-karara-iliskin-genelgeler/yesil-mutabakata-uyum-projesi-destegi-responsible-programi",
-      "son_kontrol": "2026-12-15T06:57:46Z",
+      "son_kontrol": "2026-12-15T07:10:44Z",
       "bulgular": [],
       "ozet": "374d139a918a561d",
       "ozet_surumu": 2,
@@ -52,35 +59,71 @@
     },
     "marka-teknik-destek-2026": {
       "url": "https://marka.org.tr/2026-yili-teknik-destek-programi/",
-      "son_kontrol": "2026-12-15T06:57:55Z",
+      "son_kontrol": "2026-12-15T07:10:51Z",
       "bulgular": [],
       "ozet": "07139bec6b5b7f0e",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-10",
       "referans_ozet": "07139bec6b5b7f0e",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://marka.org.tr/2026-yili-teknik-destek-programi/",
+          "etiket": "stos#eylul-ekim#kasim-aralik",
+          "deger": "2026-12-31"
+        },
+        "ara:Kasım-Aralık dönemi son başvuru": {
+          "url": "https://marka.org.tr/2026-yili-teknik-destek-programi/",
+          "etiket": "stos#eylul-ekim#kasim-aralik",
+          "deger": "2026-12-31"
+        }
+      }
     },
     "kalkinma-ajanslari-genel": {
       "url": "https://kaysuygulama.sanayi.gov.tr",
-      "son_kontrol": "2026-12-15T06:57:59Z",
+      "son_kontrol": "2026-12-15T07:10:57Z",
       "bulgular": [
         "sayfa açılamadı: URLError"
       ],
       "durum": "erisilemedi"
     },
+    "kosgeb-yesil-sanayi-2026-01": {
+      "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek",
+      "son_kontrol": "2026-12-15T07:12:11Z",
+      "bulgular": [],
+      "ozet": "d279c13b68eee214",
+      "ozet_surumu": 2,
+      "teyit_tarihi": "2026-11-18",
+      "referans_ozet": "d279c13b68eee214",
+      "durum": "ok",
+      "capalar": {
+        "ara:Proje başvurusu son tarihi (ön başvurusu uygun bulunanlar)": {
+          "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek",
+          "etiket": "ininilani:#projebasvurusu:#–",
+          "deger": "2027-01-31"
+        }
+      }
+    },
     "kosgeb-yapay-zeka-kredi-2026": {
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi",
-      "son_kontrol": "2026-12-15T06:59:14Z",
+      "son_kontrol": "2026-12-15T07:12:15Z",
       "bulgular": [],
       "ozet": "8dffe0babac5dfe9",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "8dffe0babac5dfe9",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi",
+          "etiket": "diprogramibasvurularitemmuz–",
+          "deger": "2026-12-31"
+        }
+      }
     },
     "kosgeb-acil-durumlar-sel-2026": {
       "url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi",
-      "son_kontrol": "2026-12-15T06:59:18Z",
+      "son_kontrol": "2026-12-15T07:12:19Z",
       "bulgular": [],
       "ozet": "30e653315e4948c2",
       "ozet_surumu": 2,
@@ -90,67 +133,170 @@
     },
     "eureka-turkiye-ispanya-2026": {
       "url": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi",
-      "son_kontrol": "2026-12-15T06:59:23Z",
+      "son_kontrol": "2026-12-15T07:12:23Z",
       "bulgular": [],
       "ozet": "ad1754705076f787",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "ad1754705076f787",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/eureka-network-turkiye-ispanya-2026-yili-cagrisi-acildi",
+          "etiket": "slararasicagrikapanistarihi:",
+          "deger": "2027-03-03"
+        }
+      }
     },
     "eureka-globalstars-japonya-2026": {
       "url": "https://tubitak.gov.tr/tr/duyuru/eureka-globalstars-japonya-2026-cagrisi-acildi",
-      "son_kontrol": "2026-12-15T06:59:27Z",
+      "son_kontrol": "2026-12-15T07:12:27Z",
       "bulgular": [],
       "ozet": "0117f80d5a2dab6d",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "0117f80d5a2dab6d",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/eureka-globalstars-japonya-2026-cagrisi-acildi",
+          "etiket": "luslararasibasvurusontarihi:",
+          "deger": "2027-01-20"
+        }
+      }
     },
     "tubitak-2244-2026": {
       "url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi",
-      "son_kontrol": "2026-12-15T06:59:32Z",
+      "son_kontrol": "2026-12-15T07:12:32Z",
       "bulgular": [],
       "ozet": "fe95784e7b40fa22",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "fe95784e7b40fa22",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi",
+          "etiket": "doktoraprogrami'nabasvurular",
+          "deger": "2026-12-22"
+        }
+      }
     },
     "tubitak-1007-savtag-balistik-kiyafet": {
       "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi",
-      "son_kontrol": "2026-12-15T06:59:36Z",
+      "son_kontrol": "2026-12-15T07:12:36Z",
       "bulgular": [],
       "ozet": "5a2a832408065fbd",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "5a2a832408065fbd",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi",
+          "etiket": "nerileriicinsonbasvurutarihi",
+          "deger": "2026-12-16"
+        }
+      }
     },
     "tubitak-1007-savtag-aromatik-poliamid": {
       "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi",
-      "son_kontrol": "2026-12-15T06:59:41Z",
+      "son_kontrol": "2026-12-15T07:12:40Z",
       "bulgular": [],
       "ozet": "a2693127a0095a5c",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "a2693127a0095a5c",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi",
+          "etiket": "nerileriicinsonbasvurutarihi",
+          "deger": "2026-12-16"
+        }
+      }
     },
     "ep-permed-jtc2027": {
       "url": "https://tubitak.gov.tr/tr/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi",
-      "son_kontrol": "2026-12-15T06:59:45Z",
+      "son_kontrol": "2026-12-15T07:12:45Z",
       "bulgular": [],
       "ozet": "5733ee28e9982277",
       "ozet_surumu": 2,
       "teyit_tarihi": "2026-11-18",
       "referans_ozet": "5733ee28e9982277",
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "ara:1. aşama TÜBİTAK ulusal başvurusu": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi",
+          "etiket": "ulusalbasvurusuicinsontarih:",
+          "deger": "2027-01-27"
+        }
+      }
+    },
+    "innowwide-5-2026": {
+      "url": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi",
+      "son_kontrol": "2026-12-15T07:12:49Z",
+      "bulgular": [],
+      "ozet": "fe232d800ff2314c",
+      "ozet_surumu": 2,
+      "teyit_tarihi": "2026-11-18",
+      "referans_ozet": "fe232d800ff2314c",
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/yenilikci-kobiler-icin-avrupa-ortakligi-innowwide-5-cagrisi-acildi",
+          "etiket": "riacilisi:#sonbasvurutarihi:",
+          "deger": "2026-12-01"
+        }
+      }
+    },
+    "tubitak-1007-savtag-alternatif-haberlesme": {
+      "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-alternatif-haberlesme-sistemi-gelistirilmesi-projesi-cagrisi-acildi",
+      "son_kontrol": "2026-12-15T07:12:53Z",
+      "bulgular": [],
+      "ozet": "fd6d52a04ffd404e",
+      "ozet_surumu": 2,
+      "teyit_tarihi": "2026-11-18",
+      "referans_ozet": "fd6d52a04ffd404e",
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-alternatif-haberlesme-sistemi-gelistirilmesi-projesi-cagrisi-acildi",
+          "etiket": "nerileriicinsonbasvurutarihi",
+          "deger": "2026-12-14"
+        }
+      }
+    },
+    "forest-pathways-2026": {
+      "url": "https://tubitak.gov.tr/tr/duyuru/ufuk-avrupa-programi-forest-ortakligi-2026-ortak-cagrisi-basvurulara-acildi",
+      "son_kontrol": "2026-12-15T07:12:58Z",
+      "bulgular": [],
+      "ozet": "cc967ebff00de6a6",
+      "ozet_surumu": 2,
+      "teyit_tarihi": "2026-11-18",
+      "referans_ozet": "cc967ebff00de6a6",
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/ufuk-avrupa-programi-forest-ortakligi-2026-ortak-cagrisi-basvurulara-acildi",
+          "etiket": "rasibasvurulariicinsontarih:",
+          "deger": "2026-12-02"
+        },
+        "ara:1. aşama ulusal başvurunun PBS'de onaylanması": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/ufuk-avrupa-programi-forest-ortakligi-2026-ortak-cagrisi-basvurulara-acildi",
+          "etiket": "ndenonaylanmasiicinsontarih:",
+          "deger": "2026-12-08"
+        },
+        "ara:1. aşama ulusal başvuru e-imza": {
+          "url": "https://tubitak.gov.tr/tr/duyuru/ufuk-avrupa-programi-forest-ortakligi-2026-ortak-cagrisi-basvurulara-acildi",
+          "etiket": "vurunune-imzasiicinsontarih:",
+          "deger": "2026-12-11"
+        }
+      }
     },
     "tubitak-1832-2026-3": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-      "son_kontrol": "2026-12-15T06:59:49Z",
+      "son_kontrol": "2026-12-15T07:13:02Z",
       "bulgular": [],
       "ozet": "4bf0f4131e072320",
       "ozet_surumu": 2,
@@ -159,7 +305,24 @@
       "notlar": [
         "son başvuru tarihi çağrı belgesinde (PDF) doğrulandı"
       ],
-      "durum": "ok"
+      "durum": "ok",
+      "capalar": {
+        "basvuru_bitis": {
+          "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf",
+          "etiket": "ntarih#cagrikapanistarihi***",
+          "deger": "2027-01-11"
+        },
+        "ara:Kuruluş bazlı ön kayıt son tarihi": {
+          "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf",
+          "etiket": "usbazlionkayit**icinsontarih",
+          "deger": "2027-01-07"
+        },
+        "ara:Sistem hatası halinde dilekçe son tarihi": {
+          "url": "https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf",
+          "etiket": "nyapilamamasidurumunda,engec",
+          "deger": "2027-01-18"
+        }
+      }
     }
   }
 }
