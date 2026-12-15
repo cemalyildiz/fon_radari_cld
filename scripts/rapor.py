@@ -36,6 +36,17 @@ def main():
 
     satirlar, anahtarlar = [], []
 
+    oto = [(cid, s) for cid, s in izleme.items() if s.get("otomatik_guncelleme")]
+    if oto:
+        satirlar.append("## Otomatik güncellenen tarihler (%d)" % len(oto))
+        satirlar.append("Resmî kaynakta tarih değişti; kayıt otomatik güncellendi (scripts/tarih_takip.py). Sitede kartta belirtiliyor.\n")
+        for cid, s in oto:
+            for d in s["otomatik_guncelleme"]:
+                satirlar.append("- **%s** — %s: %s → **%s** ([kaynak](%s))" % (
+                    calls.get(cid, {}).get("baslik", cid), d["ad"], d["eski"], d["yeni"], d["kaynak"]))
+                anahtarlar.append("otomatik:%s:%s:%s" % (cid, d["ad"], d["yeni"]))
+        satirlar.append("")
+
     yeniden = [(cid, s) for cid, s in izleme.items() if s.get("durum") == "yeniden_teyit"]
     satirlar.append("## 1. Resmî kaynağı değişen kayıtlar — yeniden teyit gerekli (%d)" % len(yeniden))
     satirlar.append("Kaynak sayfası, kaydın son teyidinden bu yana değişmiş veya kayıttaki son tarih sayfada artık geçmiyor. Süre uzatımı, iptal ya da yeni bir dönem olabilir.\n")

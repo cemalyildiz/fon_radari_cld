@@ -54,6 +54,9 @@ jobs:
         continue-on-error: true
         run: python scripts/check_sources.py
 
+      - name: Otomatik tarih guncellemesinden sonra kayitlari yeniden isle
+        run: python scripts/update_data.py
+
       - name: Dogrulama raporunu hazirla
         run: |
           [ -f data/rapor_anahtarlar.txt ] && cp data/rapor_anahtarlar.txt /tmp/onceki.txt || : > /tmp/onceki.txt
@@ -69,8 +72,12 @@ jobs:
           git add data/*.json data/rapor_anahtarlar.txt
           if ! git diff --cached --quiet; then
             git commit -m "chore: gunluk veri kontrolu, cagri taramasi ve kaynak izleme [otomatik]"
-            git pull --rebase --autostash -q origin main
-            git push
+            # GitHub tarafinda gecici push hatalari olabiliyor (or. 08.12.2026 "commit_refs_rules"): 3 kez dene
+            for i in 1 2 3; do
+              git pull --rebase --autostash -q origin main && git push && break
+              [ "$i" = 3 ] && exit 1
+              sleep 20
+            done
           else
             echo "Degisiklik yok."
           fi
@@ -95,7 +102,8 @@ jobs:
               {
                 echo "Rapora **$(wc -l < /tmp/yeni.txt)** yeni madde eklendi ($(date -u +%Y-%m-%d)):"
                 echo
-                sed -e 's/^izleme:\([^:]*\):\(.*\)/- Yeniden teyit gerekli: `\1` — \2/' \
+                sed -e 's/^otomatik:\([^:]*\):\([^:]*\):\(.*\)/- Tarih otomatik güncellendi: `\1` — \2 → \3/' \
+                    -e 's/^izleme:\([^:]*\):\(.*\)/- Yeniden teyit gerekli: `\1` — \2/' \
                     -e 's/^dogrulama:\([^:]*\):.*/- Teyit uyarısı: `\1`/' \
                     -e 's/^kesif:\(.*\)/- Yeni sayfa: \1/' /tmp/yeni.txt | head -40
               } > /tmp/yorum.md

@@ -389,3 +389,7 @@ main{max-width:1180px; margin:0 auto; padding:0 24px 80px;}
 .tutarsizlik ul{ margin:.35rem 0 .35rem 1.1rem; padding:0; }
 .tutarsizlik li{ margin:.15rem 0; }
 .tutarsizlik a{ color:var(--signal); }
+
+/* Resmî kaynaktan otomatik tarih güncellemesi */
+.teyit.teyit-oto{ color:#0b5394; background:rgba(11,83,148,.08); border-left:3px solid #0b5394; padding:4px 8px; border-radius:4px; font-weight:600; }
+:root[data-theme="dark"] .teyit.teyit-oto{ color:#8ab8ea; background:rgba(138,184,234,.10); border-left-color:#8ab8ea; }

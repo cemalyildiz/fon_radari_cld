@@ -34,6 +34,12 @@ Kayit uzerindeki "dogrulama" blogu:
                      Karar kurali (DOGRULAMA.md): cagri sayfasi/cagri belgesi
                      duyurudan onceliklidir; tarih celiskisinde daha guncel
                      yayimlanan kaynak, o da belirsizse en gec tarih esas alinir.
+  otomatik_guncellemeler : scripts/tarih_takip.py'nin resmi kaynakta degisen
+                     tarihi kayda isledigi her sefer: {tarih, alan, eski, yeni,
+                     kaynak, alinti}. Kartta "otomatik guncellendi" olarak gosterilir.
+Kayit uzerindeki "cagri_sayfasi": (istege bagli) cagrinin kendi sayfasi
+                     (or. TUBITAK "Basvuru araligi" alani olan sayfa); tarih
+                     takibinde ek resmi kaynak olarak okunur.
 """
 import re
 from datetime import date, datetime, timedelta, timezone
@@ -166,6 +172,14 @@ def kayit_denetle(call, now=None):
     if call.get("cerceve_program") and not dg.get("cerceve_kaniti"):
         h.append("cerceve_program=true icin dogrulama.cerceve_kaniti zorunlu")
 
+    for i, og in enumerate(dg.get("otomatik_guncellemeler") or []):
+        eksik_alan = [k for k in ("tarih", "alan", "eski", "yeni", "kaynak") if not og.get(k)]
+        if eksik_alan:
+            h.append("otomatik_guncellemeler[%d]: %s bos" % (i, ", ".join(eksik_alan)))
+        elif not resmi_mi(og["kaynak"]):
+            h.append("otomatik_guncellemeler[%d]: kaynak resmi alan adinda degil: %s" % (i, alan_adi(og["kaynak"])))
+    if call.get("cagri_sayfasi") and not resmi_mi(call["cagri_sayfasi"]):
+        h.append("cagri_sayfasi resmi alan adinda degil: %s" % alan_adi(call["cagri_sayfasi"]))
     for i, tz in enumerate(dg.get("tutarsizliklar") or []):
         eksik_alan = [a for a in ("konu", "secilen", "gerekce") if not tz.get(a)]
         kaynaklar = tz.get("kaynaklar") or []

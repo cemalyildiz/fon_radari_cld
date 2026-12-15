@@ -199,7 +199,7 @@ function openDetail(call){
     </dl>
     <p class="detail-field"><dt>Kimler Başvurabilir</dt></p>
     <p class="detail-desc" style="margin-top:-8px">${escapeHtml(call.kimler_basvurabilir || '—')}</p>
-    ${call.notlar ? `<p class="detail-note">${escapeHtml(call.notlar)}</p>` : ''}
+    ${call.notlar ? `${notUyarisi(call)}<p class="detail-note">${escapeHtml(call.notlar)}</p>` : ''}
     ${teyitDetayi(call, status)}
     <a class="detail-link" href="${call.kaynak_url}" target="_blank" rel="noopener">Resmi kaynağa git ↗</a>
   `;
@@ -230,7 +230,35 @@ function teyitDurumu(call, status){
 
 function teyitSatiri(call, status){
   const t = teyitDurumu(call, status);
-  return `<div class="teyit ${t.cls}">${escapeHtml(t.metin)}${t.link ? ` <a href="${guvenliUrl(t.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Duyuruyu aç ↗</a>` : ''}</div>${tutarsizlikSatiri(call)}`;
+  return `${otomatikSatiri(call)}<div class="teyit ${t.cls}">${escapeHtml(t.metin)}${t.link ? ` <a href="${guvenliUrl(t.link)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Duyuruyu aç ↗</a>` : ''}</div>${tutarsizlikSatiri(call)}`;
+}
+
+// Resmî kaynakta değişen tarih otomatik işlendiyse (scripts/tarih_takip.py) — son 30 gün içindekiler kartta
+function otomatikSatiri(call){
+  const liste = ((call.dogrulama && call.dogrulama.otomatik_guncellemeler) || [])
+    .filter(o => (Date.parse(trBugun()+'T00:00:00Z') - Date.parse(o.tarih+'T00:00:00Z'))/86400000 <= 30);
+  if (!liste.length) return '';
+  const son = liste[liste.length - 1].tarih;
+  const degisim = liste.filter(o => o.tarih === son).map(o => `${o.alan}: ${fmtDate(o.eski)} → ${fmtDate(o.yeni)}`).join(' · ');
+  return `<div class="teyit teyit-oto">Tarih güncellendi (${fmtDate(son)}, resmî kaynaktan otomatik): ${escapeHtml(degisim)}</div>`;
+}
+
+// Notlar insan teyidinde yazıldı; sonradan otomatik değişen tarihler notlarda eski kalabilir
+function notUyarisi(call){
+  const liste = (call.dogrulama && call.dogrulama.otomatik_guncellemeler) || [];
+  if (!liste.length) return '';
+  const guncel = {};
+  liste.forEach(o => { guncel[o.alan] = o; });
+  return `<div class="teyit teyit-oto">Aşağıdaki notlar ${fmtDate(call.dogrulama.tarih)} teyidinde yazıldı. Sonradan resmî kaynakta değişen tarihlerin güncel hâli: ${escapeHtml(Object.values(guncel).map(o => `${o.alan} ${fmtDate(o.yeni)}`).join(' · '))}.</div>`;
+}
+
+function otomatikDetayi(call){
+  const liste = (call.dogrulama && call.dogrulama.otomatik_guncellemeler) || [];
+  if (!liste.length) return '';
+  return `<div class="tutarsizlik"><strong>Otomatik tarih güncellemeleri</strong>
+    <ul>${liste.map(o => `<li>${fmtDate(o.tarih)} — ${escapeHtml(o.alan)}: ${fmtDate(o.eski)} → <strong>${fmtDate(o.yeni)}</strong>${o.alinti ? ` <em>${escapeHtml(o.alinti)}</em>` : ''} <a href="${guvenliUrl(o.kaynak)}" target="_blank" rel="noopener">↗</a></li>`).join('')}</ul>
+    <div>Yalnızca tarih otomatik güncellendi; bütçe, oran ve koşullar ${fmtDate(call.dogrulama.tarih)} tarihli teyide dayanıyor.</div>
+  </div>`;
 }
 
 // Resmî kaynaklar (duyuru / çağrı sayfası / çağrı belgesi) birbirini tutmuyorsa
@@ -263,6 +291,7 @@ function teyitDetayi(call, status){
     ${dg.eksik ? `<div><strong>Teyit edilemeyen:</strong> ${escapeHtml(dg.eksik)}</div>` : ''}
     ${dg.kanit ? `<div class="teyit-kanit">Kanıt: ${escapeHtml(dg.kanit)}</div>` : ''}
     ${tutarsizlikDetayi(call)}
+    ${otomatikDetayi(call)}
     ${iz && iz.durum === 'yeniden_teyit' ? `<div><strong>Otomatik kaynak kontrolü (${fmtDate(iz.son_kontrol)}):</strong> ${escapeHtml((iz.bulgular||[]).join(' · '))}</div>` : ''}
     ${dg.kaynak ? `<div><a href="${guvenliUrl(dg.kaynak)}" target="_blank" rel="noopener">Teyit kaynağı ↗</a></div>` : ''}
   </div>`;

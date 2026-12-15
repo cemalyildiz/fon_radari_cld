@@ -9,6 +9,8 @@ cerceve) her kaydin resmi kaynak sayfasini acar ve su sorulari sorar:
   2. Kayittaki son basvuru tarihi sayfada HALA geciyor mu?
   3. Sayfada "uzatildi", "kapandi", "iptal", "yururlukten kaldirildi" gibi
      durum degisikligi ifadeleri var mi?
+  4. Kayittaki tarihler resmi kaynakta (sayfa, cagri belgesi PDF, cagri_sayfasi)
+     degisti mi? Degistiyse kayit OTOMATIK guncellenir (scripts/tarih_takip.py).
 
 Hicbir kaydi KENDISI DEGISTIRMEZ. Bulgulari data/kaynak_izleme.json
 dosyasina yazar; site bu bulgulari kartta "yeniden teyit gerekli" olarak
@@ -33,7 +35,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from dogrulama_kurallari import cagri_durumu  # noqa: E402
+from dogrulama_kurallari import cagri_durumu, hepsini_denetle  # noqa: E402
+import tarih_takip  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CALLS_PATH = ROOT / "data" / "calls.json"
@@ -170,7 +173,9 @@ def izlenecek_url(call):
 def kontrol_et(call, onceki):
     url = izlenecek_url(call)
     sonuc = {"url": url, "son_kontrol": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "bulgular": []}
-    teyit = (call.get("dogrulama") or {}).get("tarih")
+    dg = call.get("dogrulama") or {}
+    teyit = max([dg.get("tarih") or ""] + [o.get("tarih", "") for o in dg.get("otomatik_guncellemeler") or []]) or None
+    sonuc["_metinler"] = []
     try:
         try:
             status, tur, govde = getir(url)
@@ -194,6 +199,7 @@ def kontrol_et(call, onceki):
         sonuc["bulgular"].append("site otomatik isteği engelledi veya boş sayfa döndü")
         return sonuc
 
+    sonuc["_metinler"].append((url, metin))
     h = ozet(metin)
     sonuc["ozet"], sonuc["ozet_surumu"] = h, OZET_SURUMU
     # Referans: kayit en son teyit edildiginde gorulen sayfa ozeti.
@@ -208,11 +214,25 @@ def kontrol_et(call, onceki):
         sonuc["bulgular"].append("sayfa, kaydın son teyidinden (%s) bu yana değişti" % teyit)
 
     bitis = call.get("basvuru_bitis")
-    dk = (call.get("dogrulama") or {}).get("kaynak", "")
+    dk = dg.get("kaynak", "")
+    # Ek resmi kaynaklar: cagri belgesi (PDF), ayri cagri sayfasi. Tarih takibi (tarih_takip.py) bunlari da okur.
+    pdf = None
+    if re.search(r"\.pdf($|\?)", dk, re.I):
+        pdf = pdf_metni(dk)
+        if pdf:
+            sonuc["_metinler"].append((dk, pdf))
+    for ek in (call.get("cagri_sayfasi"), dk):
+        if ek and ek != url and not re.search(r"\.pdf($|\?)", ek, re.I) and ek not in [u for u, _ in sonuc["_metinler"]]:
+            try:
+                time.sleep(ISTEK_ARASI_SN)
+                _, tur2, g2 = getir(ek)
+                if "pdf" not in tur2.lower():
+                    sonuc["_metinler"].append((ek, gorunur_metin(g2.decode("utf-8", errors="replace"))))
+            except (urllib.error.URLError, TimeoutError, OSError):
+                pass
     if bitis and not call.get("surekli_acik") and not tarih_sayfada_mi(bitis, metin):
         if re.search(r"\.pdf($|\?)", dk, re.I):
-            # Tarih cagri belgesinde (PDF) yaziyor: belgenin kendisini oku
-            pdf = pdf_metni(dk)
+            # Tarih cagri belgesinde (PDF) yaziyor
             if pdf is None:
                 sonuc["notlar"] = ["son başvuru tarihi çağrı belgesinde (PDF); belge bu kontrolde okunamadı"]
             elif not tarih_sayfada_mi(bitis, pdf, bosluksuz=True):
@@ -279,18 +299,67 @@ def ilgili_duyurular(call, adaylar):
     return sonuc
 
 
+def _yakin_kapanmis(c, gun=14):
+    """Son basvuru tarihi son `gun` gun icinde gecmis kayit: kapanistan sonra uzatma da yakalanir."""
+    b = (c.get("basvuru_bitis") or "")[:10]
+    if not b:
+        return False
+    try:
+        fark = (datetime.now(timezone.utc).date() - datetime.strptime(b, "%Y-%m-%d").date()).days
+    except ValueError:
+        return False
+    return 0 < fark <= gun
+
+
 def main():
-    calls = json.load(open(CALLS_PATH, encoding="utf-8")).get("calls", [])
+    veri = json.load(open(CALLS_PATH, encoding="utf-8"))
+    calls = veri.get("calls", [])
     onceki = {}
     if IZLEME_PATH.exists():
         onceki = json.load(open(IZLEME_PATH, encoding="utf-8")).get("kayitlar", {})
     adaylar = json.load(open(KESIF_PATH, encoding="utf-8")).get("adaylar", []) if KESIF_PATH.exists() else []
+    bugun = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    kayitlar = {}
+    kayitlar, guncellenen = {}, []
     for c in calls:
-        if cagri_durumu(c) not in ("acik", "yakinda-kapaniyor", "cerceve"):
+        if cagri_durumu(c) not in ("acik", "yakinda-kapaniyor", "cerceve") and not _yakin_kapanmis(c):
             continue
-        s = kontrol_et(c, onceki.get(c["id"]))
+        o = onceki.get(c["id"]) or {}
+        s = kontrol_et(c, o)
+        metinler = s.pop("_metinler", [])
+
+        # --- resmi kaynakta degisen tarihleri otomatik isle (scripts/tarih_takip.py) ---
+        capalar, degisiklikler, tarih_bulgulari = tarih_takip.isle(c, metinler, o.get("capalar"))
+        if capalar:
+            s["capalar"] = capalar
+        if degisiklikler:
+            yedek = json.loads(json.dumps(c))
+            tarih_takip.kayda_uygula(c, degisiklikler, bugun)
+            _, hatalar = hepsini_denetle([c])
+            if hatalar:
+                c.clear()
+                c.update(yedek)
+                s["bulgular"].append("tarih değişikliği algılandı ama kayıt kurallardan geçmedi, elle teyit gerekli: %s"
+                                     % "; ".join("%s %s→%s" % (d["ad"], d["eski"], d["yeni"]) for d in degisiklikler))
+            else:
+                guncellenen.append(c["id"])
+                s["otomatik_guncelleme"] = degisiklikler
+                # Sayfa degisikligi ve eski tarihin bulunamamasi bu guncellemeyle aciklandi
+                s["bulgular"] = [b for b in s["bulgular"]
+                                 if not b.startswith("sayfa, kaydın son teyidinden") and "bulunamadı" not in b]
+                s.setdefault("notlar", []).append("tarih(ler) resmî kaynaktan otomatik güncellendi: " + "; ".join(
+                    "%s %s → %s" % (d["ad"], d["eski"], d["yeni"]) for d in degisiklikler))
+        elif "basvuru_bitis" in capalar and capalar["basvuru_bitis"]["url"] in [u for u, _ in metinler] \
+                and not tarih_bulgulari:
+            # Sayfa degismis ama izlenen tarihler ayni: kenar icerik/baska bolum degismistir
+            onceki_sayi = len(s["bulgular"])
+            s["bulgular"] = [b for b in s["bulgular"] if not b.startswith("sayfa, kaydın son teyidinden")]
+            if len(s["bulgular"]) < onceki_sayi:
+                s.setdefault("notlar", []).append("sayfa güncellendi; izlenen tarihler otomatik kontrol edildi, değişmedi")
+        s["bulgular"] += tarih_bulgulari
+        s["durum"] = s["durum"] if s["durum"] in ("erisilemedi", "izlenemedi") else (
+            "yeniden_teyit" if s["bulgular"] else ("otomatik_guncellendi" if s.get("otomatik_guncelleme") else "ok"))
+
         # Kurumun yeni duyurusu (süre uzatımı, iptal vb.) kaynak sayfa erisilemese bile isaretlenir
         duyurular = ilgili_duyurular(c, adaylar)
         if duyurular:
@@ -299,12 +368,18 @@ def main():
                 s["bulgular"].insert(0, "kurum, son teyitten sonra yeni duyuru yayımladı: “%s” (%s)" % (d["baslik"], d["url"]))
             s["durum"] = "yeniden_teyit"
         kayitlar[c["id"]] = s
-        print("  %-36s %-14s %s" % (c["id"][:36], s["durum"], " | ".join(s["bulgular"])[:150]))
+        print("  %-36s %-20s %s" % (c["id"][:36], s["durum"], " | ".join(s["bulgular"] + s.get("notlar", []))[:150]))
         time.sleep(ISTEK_ARASI_SN)
+
+    if guncellenen:
+        with open(CALLS_PATH, "w", encoding="utf-8") as f:
+            json.dump(veri, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print("[otomatik guncelleme]", ", ".join(guncellenen))
 
     with open(IZLEME_PATH, "w", encoding="utf-8") as f:
         json.dump({"generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                   "aciklama": "Resmi kaynak sayfa izleme sonuclari (scripts/check_sources.py). Kayitlari degistirmez; yalnizca yeniden teyit gereken kayitlari isaretler.",
+                   "aciklama": "Resmi kaynak sayfa izleme sonuclari (scripts/check_sources.py). Resmi kaynakta degisen tarihler tarih_takip.py ile kayda otomatik islenir; digerleri yeniden teyit icin isaretlenir.",
                    "kayitlar": kayitlar}, f, ensure_ascii=False, indent=2)
         f.write("\n")
     from collections import Counter
