@@ -1,22 +1,30 @@
 {
-  "generated_at": "2026-12-16T16:00:54Z",
+  "generated_at": "2026-12-16T22:23:49Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
     {
-      "id": "tubitak-1007-savtag-balistik-kiyafet",
-      "baslik": "1007 - SAVTAG Balistik Kıyafet Geliştirilmesi Projesi Çağrısı",
-      "kurum": "TÜBİTAK ARDEB - SAVTAG",
-      "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 0,
-      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-kiyafet-gelistirilmesi-projesi-cagrisi-acildi"
+      "id": "marka-teknik-destek-2026",
+      "baslik": "MARKA - 2026 Teknik Destek Programı (TR42: Kocaeli, Sakarya, Düzce, Bolu, Yalova)",
+      "kurum": "Doğu Marmara Kalkınma Ajansı (MARKA)",
+      "basvuru_bitis": "2026-12-31",
+      "kalan_gun": 14,
+      "kaynak_url": "https://marka.org.tr/2026-yili-teknik-destek-programi/"
     },
     {
-      "id": "tubitak-1007-savtag-aromatik-poliamid",
-      "baslik": "1007 - SAVTAG Balistik Amaçlı Aromatik Poliamid Geliştirilmesi Projesi Çağrısı",
-      "kurum": "TÜBİTAK ARDEB - SAVTAG",
-      "basvuru_bitis": "2026-12-16",
-      "kalan_gun": 0,
-      "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi"
+      "id": "kosgeb-yapay-zeka-kredi-2026",
+      "baslik": "KOSGEB Yapay Zekâ Kredi Programı (GO Dijital Cüzdan)",
+      "kurum": "KOSGEB",
+      "basvuru_bitis": "2026-12-31",
+      "kalan_gun": 14,
+      "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi"
+    },
+    {
+      "id": "kosgeb-acil-durumlar-sel-2026",
+      "baslik": "KOSGEB Acil Durumlar Desteği - 2026 Sel ve Taşkın Felaketlerinden Etkilenen İşletmeler",
+      "kurum": "KOSGEB",
+      "basvuru_bitis": "2026-12-31",
+      "kalan_gun": 14,
+      "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
     }
   ]
 }

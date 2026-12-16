@@ -1,18 +1,14 @@
-otomatik:tubitak-2244-2026:Son başvuru tarihi:2027-01-25
-izleme:tubitak-2244-2026:sayfada durum ifadesi: 
-dogrulama:tubitak-1831:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:horizon-cl5-2026:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-turquality:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-urge:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
-dogrulama:ticaret-yesil-mutabakat-responsible:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:marka-teknik-destek-2026:teyit 36 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:kalkinma-ajanslari-genel:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:tubitak-1831:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:horizon-cl5-2026:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-turquality:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-urge:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
+dogrulama:ticaret-yesil-mutabakat-responsible:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:marka-teknik-destek-2026:teyit 37 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:kalkinma-ajanslari-genel:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:kosgeb-yapay-zeka-kredi-2026:kismi teyit: Kredinin faiz/maliyet koşulları duyuruda yok; program sayfası ayrıca okunmadı
 dogrulama:eureka-turkiye-ispanya-2026:kismi teyit: Ulusal (1509) ön başvuru ve başvuru tarihleri duyuruda yok, e-postayla bildirilecek
 dogrulama:eureka-globalstars-japonya-2026:kismi teyit: Ulusal (1509) başvuru tarihleri duyuruda yok, e-postayla bildirilecek
 dogrulama:tubitak-2244-2026:kismi teyit: Burs/destek tutarları ve proje süresi okunmadı
-dogrulama:tubitak-1007-savtag-balistik-kiyafet:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
-dogrulama:tubitak-1007-savtag-aromatik-poliamid:kismi teyit: Bütçe, süre ve müşteri kurum duyuruda yok; çağrı dokümanı gizli
 dogrulama:ep-permed-jtc2027:kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
 kesif:https://webdosya.kosgeb.gov.tr/Content/Upload/Dosya/YE%C5%9E%C4%B0L%20SANAY%C4%B0%20DP/2026/Sanayide_Temiz_ve_Do%CC%88ngu%CC%88sel_Ekonomi_Proje_Teklif_C%CC%A7ag%CC%86r%C4%B1s%C4%B1.pdf
 kesif:https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi
