@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:22:27Z",
+  "generated_at": "2026-12-16T16:00:54Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
     {
@@ -17,14 +17,6 @@
       "basvuru_bitis": "2026-12-16",
       "kalan_gun": 0,
       "kaynak_url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-balistik-amacli-aromatik-poliamid-gelistirilmesi-projesi-cagrisi-acildi"
-    },
-    {
-      "id": "tubitak-2244-2026",
-      "baslik": "2244 - Sanayi Doktora Programı (2026 Yılı Çağrısı)",
-      "kurum": "TÜBİTAK BİDEB",
-      "basvuru_bitis": "2026-12-22",
-      "kalan_gun": 6,
-      "kaynak_url": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi"
     }
   ]
 }

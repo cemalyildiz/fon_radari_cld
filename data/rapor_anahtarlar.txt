@@ -1,3 +1,5 @@
+otomatik:tubitak-2244-2026:Son başvuru tarihi:2027-01-25
+izleme:tubitak-2244-2026:sayfada durum ifadesi: 
 dogrulama:tubitak-1831:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:horizon-cl5-2026:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:ticaret-turquality:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli

@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-16T07:22:27Z",
+  "last_checked": "2026-12-16T16:00:54Z",
   "calls": [
     {
       "id": "tubitak-1831",
@@ -1341,7 +1341,7 @@
       "kurum": "TÜBİTAK BİDEB",
       "ozet": "Sanayide doktoralı araştırmacı istihdamını teşvik eden, üniversite/araştırma altyapısı ile özel sektör kuruluşunun protokolle birlikte yürüttüğü Üniversite-Sanayi İşbirliği Modeli programı.",
       "basvuru_baslangic": "2026-11-04",
-      "basvuru_bitis": "2026-12-22",
+      "basvuru_bitis": "2027-01-25",
       "surekli_acik": false,
       "destek_turu": "Burs ve proje desteği (TÜBİTAK BİDEB)",
       "destek_miktari": "Program sayfasındaki bütçe formuna göre",
@@ -1361,7 +1361,17 @@
         "kaynak": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi",
         "kanit": "Program sayfası: '2026 Yılı Başvuru Tarihleri ... Açılış 04.11.2026 Kapanış 22.12.2026'; 'Programa üniversitelerimiz ya da araştırma altyapıları; Ar-Ge veya Tasarım Merkezine Sahip Şirketler, Teknopark Şirketleri veya TÜBİTAK Projesi Sonuçlandırmış Şirketler ile protokol yaparak başvuru yapabilir'",
         "durum": "kismi",
-        "eksik": "Burs/destek tutarları ve proje süresi okunmadı"
+        "eksik": "Burs/destek tutarları ve proje süresi okunmadı",
+        "otomatik_guncellemeler": [
+          {
+            "tarih": "2026-12-16",
+            "alan": "Son başvuru tarihi",
+            "eski": "2026-12-22",
+            "yeni": "2027-01-25",
+            "kaynak": "https://tubitak.gov.tr/tr/burslar/lisansustu/egitim-burs-programlari/2244-sanayi-doktora-programi",
+            "alinti": "…aşvuru süresi uzatıldı. 2244 - Sanayi Doktora Programı'na başvurular 25 Ocak 2027 (saat ) tarih…"
+          }
+        ]
       }
     },
     {
