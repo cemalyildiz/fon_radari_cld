@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:28:54Z",
+  "generated_at": "2026-12-18T11:16:41Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
     {
@@ -7,7 +7,7 @@
       "baslik": "MARKA - 2026 Teknik Destek Programı (TR42: Kocaeli, Sakarya, Düzce, Bolu, Yalova)",
       "kurum": "Doğu Marmara Kalkınma Ajansı (MARKA)",
       "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 14,
+      "kalan_gun": 13,
       "kaynak_url": "https://marka.org.tr/2026-yili-teknik-destek-programi/"
     },
     {
@@ -15,7 +15,7 @@
       "baslik": "KOSGEB Yapay Zekâ Kredi Programı (GO Dijital Cüzdan)",
       "kurum": "KOSGEB",
       "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 14,
+      "kalan_gun": 13,
       "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi"
     },
     {
@@ -23,7 +23,7 @@
       "baslik": "KOSGEB Acil Durumlar Desteği - 2026 Sel ve Taşkın Felaketlerinden Etkilenen İşletmeler",
       "kurum": "KOSGEB",
       "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 14,
+      "kalan_gun": 13,
       "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
     }
   ]
