@@ -1,17 +1,17 @@
 izleme:tubitak-2244-2026:sayfada durum ifadesi: 
-dogrulama:tubitak-1831:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:horizon-cl5-2026:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-turquality:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:ticaret-urge:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
-dogrulama:ticaret-yesil-mutabakat-responsible:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:marka-teknik-destek-2026:teyit 42 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:kalkinma-ajanslari-genel:teyit 48 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:kosgeb-yapay-zeka-kredi-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Kredinin faiz/maliyet koşulları duyuruda yok; program sayfası ayrıca okunmadı
-dogrulama:kosgeb-acil-durumlar-sel-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli
-dogrulama:eureka-turkiye-ispanya-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Ulusal (1509) ön başvuru ve başvuru tarihleri duyuruda yok, e-postayla bildirilecek
-dogrulama:eureka-globalstars-japonya-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Ulusal (1509) başvuru tarihleri duyuruda yok, e-postayla bildirilecek
-dogrulama:tubitak-2244-2026:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Burs/destek tutarları ve proje süresi okunmadı
-dogrulama:ep-permed-jtc2027:teyit 34 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
+dogrulama:tubitak-1831:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:horizon-cl5-2026:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-turquality:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:ticaret-urge:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: 20.04.2026 genelgesindeki limit ve oranlar okunamadı.
+dogrulama:ticaret-yesil-mutabakat-responsible:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:marka-teknik-destek-2026:teyit 43 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:kalkinma-ajanslari-genel:teyit 49 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:kosgeb-yapay-zeka-kredi-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Kredinin faiz/maliyet koşulları duyuruda yok; program sayfası ayrıca okunmadı
+dogrulama:kosgeb-acil-durumlar-sel-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli
+dogrulama:eureka-turkiye-ispanya-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Ulusal (1509) ön başvuru ve başvuru tarihleri duyuruda yok, e-postayla bildirilecek
+dogrulama:eureka-globalstars-japonya-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Ulusal (1509) başvuru tarihleri duyuruda yok, e-postayla bildirilecek
+dogrulama:tubitak-2244-2026:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Burs/destek tutarları ve proje süresi okunmadı
+dogrulama:ep-permed-jtc2027:teyit 35 gun once yapilmis (sinir 30): yeniden teyit gerekli|kismi teyit: Bütçe ve firma katılım koşulları ulusal çağrı dokümanından okunmadı
 kesif:https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi
 kesif:https://tubitak.gov.tr/en/announcement/ira-sme-39th-call-open-applications
 kesif:https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi
