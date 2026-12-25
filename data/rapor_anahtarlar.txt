@@ -1,3 +1,4 @@
+izleme:kosgeb-acil-durumlar-sel-2026:sayfa, kaydın son teyidinden (2026-11-18) bu yana değişti
 izleme:tubitak-2244-2026:sayfada durum ifadesi: 
 dogrulama:tubitak-1831:teyit 51 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:horizon-cl5-2026:teyit 51 gun once yapilmis (sinir 30): yeniden teyit gerekli
