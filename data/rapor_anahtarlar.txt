@@ -1,3 +1,4 @@
+izleme:kosgeb-acil-durumlar-sel-2026:kayıttaki son başvuru tarihi (2026-12-31) sayfada bulunamadı
 izleme:tubitak-2244-2026:sayfada durum ifadesi: 
 dogrulama:tubitak-1831:teyit 53 gun once yapilmis (sinir 30): yeniden teyit gerekli
 dogrulama:horizon-cl5-2026:teyit 53 gun once yapilmis (sinir 30): yeniden teyit gerekli
