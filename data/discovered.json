@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:30:13Z",
+  "generated_at": "2026-12-30T12:44:19Z",
   "adaylar": [
     {
       "baslik": "1501 - TÜBİTAK Sanayi Ar-Ge Projeleri Destekleme Programı",
@@ -626,6 +626,20 @@
       "url": "https://ticaret.gov.tr/haberler/ticaret-bakani-omer-bolat-istanbul-ticaret-universitesinin-25-kurulus-yil-donumu-programina-katildi",
       "kaynak": "Ticaret Bakanlığı - Haberler",
       "ilk_gorulme": "2026-12-26T19:04:29Z",
+      "durum": "yeni"
+    },
+    {
+      "baslik": "1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi",
+      "kaynak": "TÜBİTAK - Duyuru Arşivi",
+      "ilk_gorulme": "2026-12-30T12:44:19Z",
+      "durum": "yeni"
+    },
+    {
+      "baslik": "1709-EUREKA-EUROSTARS 2027/1 Call is Open for Applications",
+      "url": "https://tubitak.gov.tr/en/announcement/1709-eureka-eurostars-20271-call-open-applications",
+      "kaynak": "TÜBİTAK - Announcements (EN)",
+      "ilk_gorulme": "2026-12-30T12:44:19Z",
       "durum": "yeni"
     }
   ],
