@@ -1,37 +1,13 @@
 {
-  "generated_at": "2026-12-31T13:07:47Z",
+  "generated_at": "2026-12-31T21:06:54Z",
   "esik_gun": 14,
   "yaklasan_son_tarihler": [
-    {
-      "id": "marka-teknik-destek-2026",
-      "baslik": "MARKA - 2026 Teknik Destek Programı (TR42: Kocaeli, Sakarya, Düzce, Bolu, Yalova)",
-      "kurum": "Doğu Marmara Kalkınma Ajansı (MARKA)",
-      "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 0,
-      "kaynak_url": "https://marka.org.tr/2026-yili-teknik-destek-programi/"
-    },
-    {
-      "id": "kosgeb-yapay-zeka-kredi-2026",
-      "baslik": "KOSGEB Yapay Zekâ Kredi Programı (GO Dijital Cüzdan)",
-      "kurum": "KOSGEB",
-      "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 0,
-      "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi"
-    },
-    {
-      "id": "kosgeb-acil-durumlar-sel-2026",
-      "baslik": "KOSGEB Acil Durumlar Desteği - 2026 Sel ve Taşkın Felaketlerinden Etkilenen İşletmeler",
-      "kurum": "KOSGEB",
-      "basvuru_bitis": "2026-12-31",
-      "kalan_gun": 0,
-      "kaynak_url": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi"
-    },
     {
       "id": "tubitak-1832-2026-3",
       "baslik": "1832 - Sanayide Yeşil Dönüşüm Çağrısı (2026-3)",
       "kurum": "TÜBİTAK TEYDEB (Türkiye Yeşil Sanayi Projesi, Dünya Bankası desteğiyle)",
       "basvuru_bitis": "2027-01-11",
-      "kalan_gun": 11,
+      "kalan_gun": 10,
       "kaynak_url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi"
     }
   ]
